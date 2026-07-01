@@ -18,3 +18,16 @@ DOMAIN-SUFFIX,wlan.epc
 DOMAIN-SUFFIX,ims.mnc
 DOMAIN-SUFFIX,ims.mcc
 DOMAIN-SUFFIX,epdg.epc
+#米坛
+DOMAIN-SUFFIX,bandbbs.cn
+#欧易
+#PROCESS-NAME,com.okinc.okex.gp
+#买单吧
+#PROCESS-NAME,com.bankcomm.maidanba
+DOMAIN-SUFFIX,bankcomm.com
+#币安
+#PROCESS-NAME,com.binance.dev
+#趣鸭听书
+PROCESS-NAME,com.funny.wizardnotebook
+#汽水音乐
+PROCESS-NAME,com.luna.music
